@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Generated demo/run outputs
+out/
+runs/
+*.log
+
+# Third-party vendor catalog PDFs (not redistributed in Git for copyright compliance)
+samples/real/*.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
